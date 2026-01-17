@@ -1,0 +1,2 @@
+id,latitude,longitude,description,severity,timestamp,userLocation,reporterName,phoneNumber
+feedback-1768591197,28.63183127222888,77.22101629638674,This is a demo for reporting water logging,high,2026-01-17T00:49:57.208Z,,DEMO_USER,1234567890

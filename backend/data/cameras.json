@@ -1,0 +1,30 @@
+[
+  {
+    "camera_id": "CAM_004",
+    "latitude": 28.738142764006437,
+    "longitude": 77.11447209424952,
+    "heading": 350,
+    "video_path": "video_4.mp4"
+  },
+  {
+    "camera_id": "CAM_003",
+    "latitude": 28.743396787879906,
+    "longitude": 77.12410373424137,
+    "heading": 95,
+    "video_path": "video_3.mp4"
+  },
+  {
+    "camera_id": "CAM_001",
+    "latitude": 28.735080950211263,
+    "longitude": 77.114201702369,
+    "heading": 25,
+    "video_path": "video_1.mp4"
+  },
+  {
+    "camera_id": "CAM_002",
+    "latitude": 28.745318721464802,
+    "longitude": 77.11595165856359,
+    "heading": 65,
+    "video_path": "video_2.mp4"
+  }
+]
